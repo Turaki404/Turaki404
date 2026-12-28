@@ -21,8 +21,9 @@ jobs:
       - name: Checkout steam-box
         uses: actions/checkout@v4
         with:
-          repository: YouEclipse/steam-box
+          repository: Turaki404/steam-box
           ref: master
+          token: ${{ secrets.STEAM_BOX_TOKEN }}
           path: steam-box
 
       - name: Set up Go
