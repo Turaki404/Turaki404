@@ -66,16 +66,16 @@ Theme     : Dark Violet
  <!-- steam-box start -->
 🎮 Steam playtime leaderboard
 ```text
-🚓 Grand Theft Auto V Legacy
-						    🕘 1240 hrs 25 mins
 🎮 VRChat
 						    🕘 1050 hrs 18 mins
-🎮 Forza Horizon 4
-						    🕘 1012 hrs 42 mins
 🔫 Counter-Strike 2
 						    🕘 975 hrs 40 mins
-🎮 DEAD OR ALIVE Xtreme Venus Vacation
-						    🕘 866 hrs 50 mins
+🎮 魔女的夜宴
+						    🕘 78 hrs 14 mins
+🎮 Senren＊Banka
+						    🕘 67 hrs 5 mins
+🎮 ATRI -My Dear Moments-
+						    🕘 55 hrs 43 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
