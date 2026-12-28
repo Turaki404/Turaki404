@@ -19,7 +19,7 @@ jobs:
       - name: Checkout steam-box
         uses: actions/checkout@v4
         with:
-          repository: Turaki404/steam-box
+          repository: YouEclipse/steam-box
           ref: master
           path: steam-box
 
