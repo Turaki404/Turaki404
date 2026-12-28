@@ -79,10 +79,6 @@ Theme     : Dark Violet
 						    🕘 55 hrs 43 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
-=======
-<!-- steam-box start -->
-#### <p align="center"><a href="https://gist.github.com/496f414d245529ca0b622e8db9eb0b8d" target="_blank">🎮 Steam playtime leaderboard</a></p>
->>>>>>> 62a718d (fix)
 <!-- steam-box end -->
 
 </td>
