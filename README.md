@@ -64,7 +64,21 @@ Theme     : Dark Violet
 <td valign="middle" width="52%">
 
  <!-- steam-box start -->
- <!-- steam-box end -->
+🎮 Steam playtime leaderboard
+```text
+🚓 Grand Theft Auto V Legacy
+						    🕘 1240 hrs 25 mins
+🎮 VRChat
+						    🕘 1050 hrs 18 mins
+🎮 Forza Horizon 4
+						    🕘 1012 hrs 42 mins
+🔫 Counter-Strike 2
+						    🕘 975 hrs 40 mins
+🎮 DEAD OR ALIVE Xtreme Venus Vacation
+						    🕘 866 hrs 50 mins
+```
+<!-- Powered by https://github.com/YouEclipse/steam-box . -->
+<!-- steam-box end -->
 
 </td>
 <td valign="middle" align="center" width="48%">
