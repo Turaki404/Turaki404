@@ -82,7 +82,7 @@ Theme     : Dark Violet
 #### <p align="center"><a href="https://gist.github.com/496f414d245529ca0b622e8db9eb0b8d" target="_blank">🎮 Steam playtime leaderboard</a></p>
 
 </td>
-<td valign="top" align="center" width="48%">
+<td valign="center" align="center" width="48%">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31nvizappqjlxinkdntdscfsvvu4&amp;theme=dark&amp;count=10&amp;width=500&amp;radius=20&amp;unique=1&amp;duration=1&amp;album=1&amp;footer=wave" />
   <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31nvizappqjlxinkdntdscfsvvu4&amp;theme=light&amp;count=10&amp;width=500&amp;radius=20&amp;unique=1&amp;duration=1&amp;album=1&amp;footer=wave" />
