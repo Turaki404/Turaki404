@@ -63,16 +63,8 @@ Theme     : Dark Violet
 <tr>
 <td valign="middle" width="52%">
 
-<!-- steam-box start -->
-```text
-🚓 Grand Theft Auto V Legacy        🕘 1240 hrs 25 mins
-🎮 VRChat                           🕘 1047 hrs 23 mins
-🔫 Counter-Strike 2                 🕘 959 hrs 42 mins
-🎮 魔女的夜宴                        🕘 78 hrs 14 mins
-🎮 Senren * Banka                   🕘 67 hrs 5 mins
-```
-#### <p align="center"><a href="https://gist.github.com/496f414d245529ca0b622e8db9eb0b8d" target="_blank">🎮 Steam playtime leaderboard</a></p>
-<!-- steam-box end -->
+ <!-- steam-box start -->
+ <!-- steam-box end -->
 
 </td>
 <td valign="middle" align="center" width="48%">
